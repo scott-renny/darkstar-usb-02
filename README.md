@@ -30,7 +30,7 @@ An existing **64 GB USB** engineered around repeatable investigation workflows, 
 
 **Recorded installation:** release 0.10.1 · 35 latest changed files copied and read-back verified · **18.58 GiB free at that update**. These are recorded build and file-integrity results; free space is not a live measurement. Test badges describe local staged results, not a hosted CI run.
 
-[Explore](#explore) · [Custom workflows](#what-i-engineered) · [Investigation flow](#investigation-flow) · [Interface](#interface) · [Validation](#validation-status) · [Source boundary](#public-source-boundary)
+[DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) · [Engineering dashboard](https://scott-renny.github.io/dashboard/) · [Explore](#explore) · [Custom workflows](#what-i-engineered) · [Investigation flow](#investigation-flow) · [Interface](#interface) · [Validation](#validation-status) · [Source boundary](#public-source-boundary)
 
 ---
 
@@ -95,6 +95,8 @@ The shared cyan console emblem and centered frame follow USB #1. The preview abo
 
 ## Validation status
 
+The December 13 repository review is scoped static/documentary assurance, not a new installed release. See [current audit findings](docs/validation.md).
+
 | Evidence layer | Recorded status |
 |---|---|
 | Local staged Python tests | **128 passed**, including 25 operations tests |
@@ -117,4 +119,4 @@ Original project work follows the repository MIT license. Third-party names, pac
 
 **Project references:** [Architecture](docs/architecture.md) · [Security guidance](SECURITY.md) · [Third-party attribution](THIRD_PARTY.md) · [MIT license](LICENSE)
 
-**Related project:** [COC USB #1 — technician repair and support](https://github.com/scott-renny/darkstar-usb-01). USB #2 focuses on investigation, incident response and analysis.
+**Related project:** [DARKSTAR-USB-01 — technician repair and support](https://github.com/scott-renny/darkstar-usb-01). USB #2 focuses on investigation, incident response and analysis.
