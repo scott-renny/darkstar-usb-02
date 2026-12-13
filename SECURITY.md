@@ -7,3 +7,5 @@ The public source edition omits vendor runtime/media, device-pinned installers a
 Never open a public issue containing private evidence, original case reports, credentials, device identifiers or unredacted operational logs. For a suspected vulnerability, use GitHub's private vulnerability-reporting option if enabled, or raise a minimal non-sensitive request for a private reporting channel. No private reporting service or response SLA is promised.
 
 Generated-log cleanup changes the active case and must follow preview, protected full archive, typed confirmation and manifest-lineage rules. Use archive only when the original case must remain immutable. ZIP archives are not automatically encrypted; file removal is not secure erasure. Interrupted cleanup remains review required.
+
+Before interrupted retention recovery, independently verify the archive against its retained digest and verify restored files against the original manifest. If verification fails, preserve all artifacts and stop for analyst review. This is an operator precaution pending tested recovery-code remediation, not an assertion that the current implementation enforces it.
