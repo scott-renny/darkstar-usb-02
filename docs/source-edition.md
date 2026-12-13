@@ -12,3 +12,5 @@ Publisher pointers: osquery https://github.com/osquery/osquery ; PyInstaller Ext
 
 Public-source check: the 20 stdlib response/parser tests were also run from this standalone repository and passed during publication preparation. This is separate from the 128-test staged-toolkit result.
 
+
+The source manifest and publication validation JSON preserve the original publication snapshot, not a rolling attestation of subsequent documentation edits. Compare against the historical publication revision when using those records; do not use them as an operative release manifest.
