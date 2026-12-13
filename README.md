@@ -1,9 +1,9 @@
 <div align="center">
 
-# COC USB #2
+# DARKSTAR-USB-02
 ### Digital Forensics · Incident Response · Malware Analysis
 
-A guided field toolkit for my personal Cyber Operations Center.
+A guided field toolkit for DARKSTAR SYSTEMS.
 
 [![Source edition](https://img.shields.io/badge/edition-public_source-22d3ee?style=flat-square)](docs/source-edition.md)
 [![Installed release](https://img.shields.io/badge/installed_release-0.10.1-2563eb?style=flat-square)](docs/validation.md)
@@ -21,6 +21,8 @@ A guided field toolkit for my personal Cyber Operations Center.
 <img src="docs/images/coc-usb2-share.png" alt="COC USB #2 — designed project overview graphic" width="100%">
 
 </div>
+
+> Formerly COC USB #2. Repository identity updated; installed release, historical screenshots, internal paths and device guards remain unchanged.
 
 An existing **64 GB USB** engineered around repeatable investigation workflows, evidence records, offline analysis and explicit operator decisions. The custom engineering connects tools, cases and reports through a consistent centered console interface.
 
@@ -109,10 +111,10 @@ Separate acceptance remains for real evidence, full live osquery collection, GUI
 
 Custom Python/PowerShell/Java/shell source, selected synthetic fixtures, documentation, public graphics and a sanitized validation summary are shared. Device identifiers, identity-pinned installers, original transcripts, user evidence, vendor executables, ISOs, rule bundles, symbols and VM/container payloads are excluded. The source edition has no operative `release.json` and is **not a ready-to-run USB image or generic installer**. See setup boundaries before running anything.
 
-Original project work follows the repository MIT license. Third-party names, packages and licenses retain their own rights. [USB #1](https://github.com/scott-renny/coc-usb-technician-toolkit) remains the separate repair/support toolkit.
+Original project work follows the repository MIT license. Third-party names, packages and licenses retain their own rights. [USB #1](https://github.com/scott-renny/darkstar-usb-01) remains the separate repair/support toolkit.
 
 ---
 
 **Project references:** [Architecture](docs/architecture.md) · [Security guidance](SECURITY.md) · [Third-party attribution](THIRD_PARTY.md) · [MIT license](LICENSE)
 
-**Related project:** [COC USB #1 — technician repair and support](https://github.com/scott-renny/coc-usb-technician-toolkit). USB #2 focuses on investigation, incident response and analysis.
+**Related project:** [COC USB #1 — technician repair and support](https://github.com/scott-renny/darkstar-usb-01). USB #2 focuses on investigation, incident response and analysis.
