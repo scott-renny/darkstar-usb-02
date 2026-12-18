@@ -119,4 +119,6 @@ Original project work follows the repository MIT license. Third-party names, pac
 
 **Project references:** [Architecture](docs/architecture.md) · [Security guidance](SECURITY.md) · [Third-party attribution](THIRD_PARTY.md) · [MIT license](LICENSE)
 
+Lab definitions, procedures, scoped validation and sanitized lab evidence are maintained in [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs/blob/main/docs/lab-catalogue.md#digital-forensics-and-incident-response); this repository retains toolkit implementation, release records and operational validation.
+
 **Related project:** [DARKSTAR-USB-01 — technician repair and support](https://github.com/scott-renny/darkstar-usb-01). USB #2 focuses on investigation, incident response and analysis.
